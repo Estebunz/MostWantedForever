@@ -57,7 +57,7 @@ Hey everyone! One quick fix.
 🔧 **Fixes**
 - Druids have their Class Hall back.
 
-## 3.1.1 (2026-12-25)
+## 3.1.1 (2026-12-24)
 Hey everyone! A few quick fixes.
 
 🔧 **Fixes**
@@ -65,7 +65,7 @@ Hey everyone! A few quick fixes.
 - The "You:" line under Revenge Points stays on one line. Hover it to see all of it.
 - Raid-Helper imports work for everyone who can run the event.
 
-## 3.1.0 (2026-12-25)
+## 3.1.0 (2026-12-24)
 Howdy Most Wanted, and Merry Christmas! The addon got a cleaner look.
 
 ✨ **A cleaner look**
@@ -93,7 +93,7 @@ Howdy Most Wanted, and Merry Christmas! The addon got a cleaner look.
 - Hit List is now Personal Hit List.
 - Header buttons on The Crypt line up with their bars.
 
-## 3.0.0 (2026-12-24)
+## 3.0.0 (2026-12-23)
 Hey everyone! Half a million kills is close, so we're keeping score.
 
 🏆 **Guild Achievements**
@@ -243,13 +243,13 @@ Hey everyone! Name your points and set events to repeat.
 📅 **Events**
 - Tick "Recurring?" to repeat an event every week or every 2 weeks.
 
-## 2.6.3 (2026-12-23)
+## 2.6.3 (2026-12-22)
 Hey everyone! A small wording fix.
 
 🩸 **Blood Call**
 - Hype lines now read "20 enemies killed, 13 of those were campers".
 
-## 2.6.2 (2026-12-23)
+## 2.6.2 (2026-12-22)
 Hey everyone! Quick fixes for the Blood Call boards.
 
 🩸 **Blood Call**
@@ -259,13 +259,13 @@ Hey everyone! Quick fixes for the Blood Call boards.
 🔧 **Fixes**
 - Text no longer runs off the edge in Options > Blood Call.
 
-## 2.6.1 (2026-12-23)
+## 2.6.1 (2026-12-22)
 Hey everyone! A quick fix for the weekly Blood Call report.
 
 🩸 **Blood Call**
 - The demotion list now uses your points from right before the Tuesday reset, just like promotions.
 
-## 2.6.0 (2026-12-23)
+## 2.6.0 (2026-12-22)
 Hey everyone! Shrunken heads are here, and sighting cards now target your enemy.
 
 💀 **Shrunken heads**
@@ -282,7 +282,7 @@ Hey everyone! Shrunken heads are here, and sighting cards now target your enemy.
 🔧 **Fixes**
 - One addon count, in the bottom right corner.
 
-## 2.5.0 (2026-12-22)
+## 2.5.0 (2026-12-21)
 Hey everyone! Bounties on campers, a better heat map and a calmer chat log.
 
 🩸 **Blood Call**
@@ -333,13 +333,13 @@ Hey everyone! Easier Blood Calls, a proper location picker and a tidier chat log
 - The nameplate badge sits beside raid markers.
 - Button labels never spill past their edges.
 
-## 2.3.2 (2026-12-21)
+## 2.3.2 (2026-12-20)
 Hey everyone! Quick fix.
 
 🔧 **Fixes**
 - Fixed an error that could pop up when a chat line or whisper arrived.
 
-## 2.3.0 - 2.3.1 (2026-12-20)
+## 2.3.0 - 2.3.1 (2026-12-19)
 Hey everyone! Bounty parties, Blood Call hype and a brand-new Professions tab.
 
 💰 **Bounty collected!**
