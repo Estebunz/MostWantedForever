@@ -1,6 +1,7 @@
 **[🏠 Home](Home)**
 
 **Start**
+* [⬇ Download](https://www.curseforge.com/wow/addons/mostwanted-guildaddon)
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
 * [Commands](Commands)

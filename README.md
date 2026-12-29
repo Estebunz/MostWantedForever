@@ -4,7 +4,7 @@
 
 <p align="center"><em>Hunt together. Bleed together. Never get camped alone.</em></p>
 
-<p align="center"><a href="https://github.com/Estebunz/MostWantedForever/wiki"><b>📖 Read the wiki</b></a> · <a href="https://github.com/Estebunz/MostWantedForever/wiki/Getting-Started">Getting Started</a> · <a href="https://github.com/Estebunz/MostWantedForever/wiki/FAQ">FAQ</a> · <a href="https://github.com/Estebunz/MostWantedForever/wiki/Commands">Commands</a></p>
+<p align="center"><a href="https://github.com/Estebunz/MostWantedForever/wiki"><b>📖 Read the wiki</b></a> · <a href="https://www.curseforge.com/wow/addons/mostwanted-guildaddon"><b>⬇ Download on CurseForge</b></a> · <a href="https://github.com/Estebunz/MostWantedForever/wiki/Getting-Started">Getting Started</a> · <a href="https://github.com/Estebunz/MostWantedForever/wiki/FAQ">FAQ</a> · <a href="https://github.com/Estebunz/MostWantedForever/wiki/Commands">Commands</a></p>
 
 ---
 
@@ -27,7 +27,7 @@ The guild addon for **World of Warcraft Forever**. One window for everything you
 
 ## Installing
 
-Use the CurseForge app, or unzip into your WoW Forever `Interface/AddOns/` folder, then fully restart the game. See **[Getting Started](https://github.com/Estebunz/MostWantedForever/wiki/Getting-Started)**.
+Get it on **[CurseForge](https://www.curseforge.com/wow/addons/mostwanted-guildaddon)** with the CurseForge app, or unzip into your WoW Forever `Interface/AddOns/` folder, then fully restart the game. See **[Getting Started](https://github.com/Estebunz/MostWantedForever/wiki/Getting-Started)**.
 
 > ⚠ **WoW Forever only.** The more guildmates run it, the more complete everything gets.
 

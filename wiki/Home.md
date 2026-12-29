@@ -10,6 +10,7 @@ There's nothing to set up and no website. Everything travels over the guild's ow
 
 ## Start here
 
+* **[⬇ Download on CurseForge](https://www.curseforge.com/wow/addons/mostwanted-guildaddon)**
 * **[Getting Started](Getting-Started)** - install it, open it, and find your way around
 * **[FAQ](FAQ)** - quick answers to the usual questions
 * **[Commands](Commands)** - every `/mw` command
