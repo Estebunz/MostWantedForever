@@ -5,6 +5,7 @@
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
 * [Commands](Commands)
+* [Changelog](Changelog)
 
 **Tabs**
 * [The Crypt](The-Crypt)
