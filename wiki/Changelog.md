@@ -2,9 +2,17 @@
 
 Every Most Wanted Forever release, newest first. Versions 1.4 and older are on **[Changelog: 1.x and older](Changelog-1.x)**.
 
-* [3.x](#323-2026-12-28) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
+* [3.x](#325-2026-12-28) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
 
 ---
+
+## 3.2.5 (2026-12-28)
+Hey everyone! A few quick fixes. This release includes 3.2.4.
+
+🔧 **Fixes**
+- The fake Half a Million popup is gone for good, so everyone gets the real party.
+- The chat log stops jumping while you scroll back through history.
+- The chat log no longer works in the background when it's closed, so busy nights run smoother.
 
 ## 3.2.3 (2026-12-28)
 Howdy Most Wanted! The addon puts on its cowboy boots. This release rolls up 3.2.0 to 3.2.3.
