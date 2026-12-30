@@ -31,7 +31,7 @@ Press **+ New Event**, or click an empty day on the calendar. Give it a name, ty
 * Signed-up players get reminders at 5 minutes, 2:30 and 1 minute left, then a countdown over the last 30 seconds.
 * A small floating timer shows how long is left. Drag it, click it, or hide it.
 * **+5 / +10 / +15** add bonus time, and **End Now** stops it early.
-* **Add kills:** if the addon missed someone's kills, an event planner can press **Add kills** on that player's row, enter the number and a short note. Everyone sees it on the row (like "+4 by Name", with the note on hover), and **Undo** takes it back.
+* **Add kills:** if the addon missed someone's kills, an event planner can press **Add kills** on that player's row, enter the number and a short note, during the event or after it ends. Added kills count toward the event score only, not HKs. Everyone sees them on the row (like "+4 by Name", with the note on hover), and **Undo** takes it back.
 
 ## Teams
 
