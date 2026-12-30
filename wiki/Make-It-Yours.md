@@ -21,9 +21,9 @@ Also: framed or classic windows, fonts, rounded corners, gothic headings, textur
 ## Sounds & Notifications
 
 * Every sound and popup can be turned on or off, with a Play button to hear each one.
-* Turn off all popups, or only in a party or raid, or in dungeons, raids and battlegrounds.
+* Turn off all popups, or only in a party or raid. Popups are **off in dungeons, raids and battlegrounds** by default; untick that in Sounds & Notifications if you want them there.
 * **Popup size** makes every popup 50% to 200% of normal.
 * Drag any popup to move it. One button puts them all back.
-* **Ask to mute notifications when I join a raid**, or `/mw mute` any time.
+* **Ask to mute notifications when I join a raid**: pick **All** to turn them all off, **Some...** to choose which ones stay on, or **Keep on**. Or type `/mw mute` any time.
 
 > The game doesn't let addons set a volume per sound, so there's no volume slider.

@@ -28,14 +28,13 @@ The Guild Leader can always do everything. The guild's **Discord info** is set h
 
 ## The Bounty Hunter
 
-**Options > GM tools > Blood Call > Bounty Hunter...** sets the [Bounty Hunter](Bounties#the-bounty-hunter) rules:
-
-* Points per bounty kill (1 by default)
-* Points needed to take the spot (100 by default)
-* Which guild rank The Bounty Hunter gets, picked from your own ranks
-* A weekly drop for bounty points (0% by default, in 5% steps)
+The [Bounty Hunter](Bounties#the-bounty-hunter) is whoever has claimed the most bounties. **Options > GM tools > Blood Call > Bounty Hunter...** sets which guild rank they get, picked from your own ranks.
 
 When someone takes the spot, the Guild Leader is told, and **Promote** / **Demote** on The Bounty Hunter card on The Crypt changes the rank.
+
+## Events
+
+Event runners can remove someone from an event's sign-ups, and pick which ranks can sign up for each event. See [Guild Events](Guild-Events).
 
 ## Weekly Blood Call Report
 

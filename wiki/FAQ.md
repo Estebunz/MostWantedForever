@@ -28,7 +28,7 @@ No. Addons can't move gold. The poster pays the killer themselves.
 Yes: **Mute my deaths** in Options > Sounds & Notifications.
 
 **How do I turn off popups during a raid?**
-Type `/mw mute`, or turn on **Ask to mute notifications when I join a raid** in Options.
+They're off inside dungeons, raids and battlegrounds by default. When you join a raid, the addon asks if you want to turn off **All** or **Some** notifications. You can also type `/mw mute` any time.
 
 **When does the week reset?**
 Tuesday at 7:00 AM Pacific, with Blizzard's weekly reset.

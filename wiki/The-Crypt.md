@@ -16,9 +16,9 @@ Four tiles. Click any of them to go to its tab.
 The middle of the page, in four parts:
 
 * **Blood Calls** - who's being camped right now, with **Join**. Scroll for more. Click a call for its map, campers and helpers. See [Blood Calls](Blood-Calls).
-* **Blood Call Leaders** - This week or All time: joins, kills and points. **View all** (or a click anywhere on the card) opens the full Blood Call leaderboard.
+* **Head Hunters** - the Blood Call leaders, This week or All time: joins, kills and points. Scroll for more. **View all** (or a click anywhere on the card) opens the full Blood Call leaderboard.
 * **Top Bounties** - the biggest open bounties, with **View all bounties**. **+ Post a Bounty** sits next to **Raise a Blood Call**.
-* **The Bounty Hunter** - the one guildmate who holds the spot, with their bounties claimed, gold paid and time as Bounty Hunter. See [Bounties](Bounties#the-bounty-hunter).
+* **The Bounty Hunter** - the guildmate who's claimed the most bounties, flexing as a small 3D model, with their bounties claimed, gold paid and time as Bounty Hunter. See [Bounties](Bounties#the-bounty-hunter).
 
 ## Down the side
 

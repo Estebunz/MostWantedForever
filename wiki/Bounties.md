@@ -17,12 +17,12 @@ Open someone else's bounty and **add your own gold**. The bounty shows the total
 
 ## Collecting
 
-* When a guildmate gets an honorable kill on a bounty target, their addon reports it.
+* When a guildmate gets an honorable kill on a bounty target in the open world, their addon reports it. Kills in battlegrounds and arenas don't count.
 * Everyone gets a **Bounty Collected** banner, and the poster and everyone who added gold are told who to pay.
 * Up to 10 guildmates can claim the same bounty before it runs out, and every claimer is listed.
 * Claimed posters get a big red **DEAD!** stamp.
 * The poster presses **Paid** to take it down, and it counts toward the killer's bounties on their character sheet.
-* Only the **first** claimer gets bounty points toward The Bounty Hunter.
+* Only the **first** claimer's kill counts toward The Bounty Hunter.
 * Options can take a screenshot of your bounty kills.
 
 > 💰 The addon never moves gold. The poster pays the killer themselves.
@@ -35,14 +35,12 @@ Every open bounty hangs as a **Wanted** poster with the target's class, race and
 
 Only one guildmate can be **The Bounty Hunter** at a time.
 
-* Every claimed bounty earns bounty points (1 per bounty unless the Guild Leader changes it).
-* The first to reach the Guild Leader's mark (**100 points** by default) takes the spot. Until then the badge stays empty.
-* The holder keeps it until someone **passes** their points. A tie stays with the holder.
-* The Guild Leader can set a weekly drop for bounty points (0% by default, so they don't drop).
+* It's whoever has **claimed the most bounties**. The first bounty kill takes the empty spot.
+* The holder keeps it until someone **passes** them. A tie stays with the holder.
 * The addon tells the Guild Leader who should hold the rank, and they press **Promote** or **Demote** on The Bounty Hunter card. The addon never changes ranks by itself.
 * **Time as BH** counts from the moment someone takes the spot, not from the Guild Leader's click.
 
-The holder is shown on [The Crypt](The-Crypt), and the full list is on the **Bounties** leaderboard in [Outlaw Legends](Outlaw-Legends): bounties claimed, gold paid and time as Bounty Hunter.
+The holder flexes on [The Crypt](The-Crypt), and the full list is on the **Bounties** leaderboard in [Outlaw Legends](Outlaw-Legends): bounties claimed, gold paid and time as Bounty Hunter.
 
 ## Revenge Points
 

@@ -2,9 +2,38 @@
 
 Every Most Wanted Forever release, newest first. Versions 1.4 and older are on **[Changelog: 1.x and older](Changelog-1.x)**.
 
-* [3.x](#335-2026-12-29) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
+* [3.x](#337-2026-12-30) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
 
 ---
+
+## 3.3.7 (2026-12-30)
+Howdy Most Wanted! A fresh batch of upgrades, straight from your ideas!
+
+📅 **Events**
+- Event runners can remove one person from the sign-up list.
+- Pick which ranks can sign up. All ranks are checked by default.
+
+🩸 **Blood Call**
+- Leaders is now Head Hunters, with a longer list you can scroll.
+- Update call: move your Blood Call to where you are and change the campers.
+- No Blood Calls, Revenge Points or bounty credit in battlegrounds.
+
+💀 **Bounties**
+- The Bounty Hunter is whoever has claimed the most bounties.
+- The Bounty Hunter now flexes on The Crypt.
+- Everyone sees the same guild bounty totals.
+
+🔔 **Notifications**
+- Popups are off in dungeons, raids and battlegrounds by default.
+- Joining a raid asks if you want to turn off All or Some notifications.
+
+🔧 **Fixes**
+- Deaths while passing the Gurubashi Arena count now. Only the pit is skipped.
+- Players get credit when their pet or totem lands the killing blow.
+- Big memory fix for events, and less guild sync traffic.
+- Enemy guild events show right after updating from an older version.
+
+⚠ Restart your game fully after updating.
 
 ## 3.3.5 (2026-12-29)
 Howdy Most Wanted! Time to put a price on some heads! This release covers everything since 3.2.5.

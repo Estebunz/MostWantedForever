@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/Estebunz/MostWantedForever/main/images/Tab_history.png" width="40"> Guild Events
 
-The **Events** tab has the calendar, upcoming events and past scoreboards. Anyone can sign up. The ranks your Guild Leader picks can create and run events.
+The **Events** tab has the calendar, upcoming events and past scoreboards. The ranks your Guild Leader picks can create and run events, and each event can say which ranks may sign up.
 
 ## Event types
 
@@ -16,6 +16,12 @@ Press **+ New Event**, or click an empty day on the calendar. Give it a name, ty
 
 * **Recurring:** every week or every 2 weeks. The next one is made by itself when one ends.
 * **Start automatically:** the event goes live on its own after a 10 second countdown.
+* **Who can sign up:** tick the ranks that can join. All ranks are ticked by default. Others see "Not open to your rank", though their kills still count as usual.
+
+## Sign-ups
+
+* Press **Sign up** on any event that's open to your rank.
+* Event runners can remove one person with the **✕** on their row.
 
 ## Starting and running it
 

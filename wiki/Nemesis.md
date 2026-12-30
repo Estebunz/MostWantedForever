@@ -16,7 +16,7 @@ When a guildmate dies to enemy players in the open world, a small card pops up w
 
 **Mute my deaths** (Options > Sounds & Notifications) stops guildmates getting a popup when you die. Your death still goes in the Death Log.
 
-Deaths in the **Gurubashi Arena** never count, since it's free-for-all.
+Deaths in the **Gurubashi Arena** pit (the Battle Ring) never count, since it's free-for-all. Dying while passing by the arena counts like anywhere else. If a pet or totem lands the killing blow, its owner gets the credit.
 
 ## Kill on Sight
 

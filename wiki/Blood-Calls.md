@@ -6,7 +6,9 @@ _Never get camped alone._
 
 * **By itself:** die twice to the same killers and a help request pops up. Tick the campers and send it.
 * **By hand:** press **Raise a Blood Call** on The Crypt, or type `/mw bc`.
+* Blood Calls are for the open world only. You can't raise one in a battleground or arena, and kills there earn no points.
 * There's one call per group. If your party or raid already has one, the button becomes **Add to our Blood Call**. The caller or group leader can **Announce again** every 2 minutes.
+* **Update call** (on your own call) moves it to where you are now and lets you add or remove campers. It's the same call, so the joiners, kills and time left stay.
 * Enemies who kill the caller or a helper during the call are added to the camper list by themselves.
 * **Put a bounty on campers** (on the call card) adds a price to each camper. These bounties last as long as the call.
 
