@@ -1,0 +1,23 @@
+name: 💡 Suggest an idea
+description: A new feature or a change you'd like to see.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea for Most Wanted Forever? Tell us about it. A sentence or two is plenty.
+
+        ⚠ **Everyone can read this page.** Please don't post private things: no passwords, emails, real names or Discord DMs. Character names are OK.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      placeholder: "A sound when someone joins my Blood Call."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help? (optional)
+      placeholder: "I'd know help is coming without looking at the card."

@@ -31,4 +31,4 @@ Get it on **[CurseForge](https://www.curseforge.com/wow/addons/mostwanted-guilda
 
 > ⚠ **WoW Forever only.** The more guildmates run it, the more complete everything gets.
 
-🐛 Found a bug or have an idea? Type `/mw debug`, press **Copy bug report**, and tell an officer.
+🐛 **[Report a bug](https://github.com/Estebunz/MostWantedForever/issues/new?template=bug-report.yml)** · 💡 **[Suggest an idea](https://github.com/Estebunz/MostWantedForever/issues/new?template=suggest-an-idea.yml)** (free GitHub account needed), or just tell an officer.

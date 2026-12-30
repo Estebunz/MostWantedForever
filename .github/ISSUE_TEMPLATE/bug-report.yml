@@ -1,0 +1,35 @@
+name: 🐛 Report a bug
+description: Something in Most Wanted Forever isn't working right.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the addon better! Keep it short, a sentence or two is fine.
+
+        ⚠ **Everyone can read this page.** Please don't post private things: no passwords, emails, real names or Discord DMs. Character names are OK.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      placeholder: "The Blood Call card didn't close after the call ended."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing when it happened?
+      placeholder: "I raised a Blood Call in Tanaris, then zoned into Gadgetzan."
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      description: Shown at the top of Options, or in The Gang next to your name.
+      placeholder: "3.3.5"
+  - type: textarea
+    id: report
+    attributes:
+      label: Bug report (optional)
+      description: Type `/mw debug` in game, press **Copy bug report** and paste it here. Screenshots can be dragged into this box too.
+      render: text

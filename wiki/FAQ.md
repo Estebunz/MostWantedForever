@@ -37,4 +37,7 @@ Tuesday at 7:00 AM Pacific, with Blizzard's weekly reset.
 No. Guildmates' addons send back what your PC is missing when you log in. Only Options settings stay per PC.
 
 **I found a bug.**
-Type `/mw debug`, press **Copy bug report** and paste it in Discord, or tell an officer.
+**[Report it here](https://github.com/Estebunz/MostWantedForever/issues/new?template=bug-report.yml)** (you need a free GitHub account). Type `/mw debug` and press **Copy bug report** to paste the details in. You can also paste it in Discord or tell an officer.
+
+**I have an idea for the addon.**
+**[Suggest it here](https://github.com/Estebunz/MostWantedForever/issues/new?template=suggest-an-idea.yml)**, or tell an officer.

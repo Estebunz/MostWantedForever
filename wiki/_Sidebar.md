@@ -6,6 +6,8 @@
 * [FAQ](FAQ)
 * [Commands](Commands)
 * [Changelog](Changelog)
+* [🐛 Report a bug](https://github.com/Estebunz/MostWantedForever/issues/new?template=bug-report.yml)
+* [💡 Suggest an idea](https://github.com/Estebunz/MostWantedForever/issues/new?template=suggest-an-idea.yml)
 * [History](History)
 
 **Tabs**

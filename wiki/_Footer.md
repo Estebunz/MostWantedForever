@@ -1,1 +1,1 @@
-🗡 **Most Wanted Forever** · Built for World of Warcraft Forever · 🐛 Found a bug? `/mw debug` > Copy bug report, or tell an officer.
+🗡 **Most Wanted Forever** · Built for World of Warcraft Forever · 🐛 [Report a bug](https://github.com/Estebunz/MostWantedForever/issues/new?template=bug-report.yml) · 💡 [Suggest an idea](https://github.com/Estebunz/MostWantedForever/issues/new?template=suggest-an-idea.yml)
