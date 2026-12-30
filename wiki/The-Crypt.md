@@ -4,22 +4,36 @@ The Crypt is the front page. It's what you see when you open Most Wanted.
 
 ## Along the top
 
-Four big numbers. Click any of them to go to its tab.
+Four tiles. Click any of them to go to its tab.
 
-* **This week's HKs** for the whole guild
-* **What's next:** today's guild events, or Blizzard's Calendar (holidays, battleground weekends). One button switches between them.
-* **Who's online** and the busiest zone
+* **Guild lifetime HKs** (or this week's, one click switches), with a thin **road bar** under it showing how close the guild is to its next big HK milestone
+* **Next Guild Event** - today's event with its time and place, and "+N more today". Hover it for all of today's events. With nothing today, it shows the next one.
+* **Online now** and the busiest zone
 * **Open bounties** and the biggest one
 
-## The rest of the page
+## Blood Call & Bounties
 
-* **Next event** - a strip with **Sign me up** and **View**
-* **Road to the next milestone** - how close the guild is to its next big HK number, with this week's pace
-* **Blood Call board** - who's being camped right now, and the top Revenge Points. Click a call for its map, campers and helpers. See [Blood Calls](Blood-Calls).
-* **LFG** - guildmates looking for a group for world PvP, a battleground, questing, a dungeon or a raid, with **Whisper** and **Invite** buttons. Post your own with **+ Post**, and pick which kinds of posts you want to see.
-* **Guild Activity** - the latest level-ups, epic loot, PvP ranks, achievements, deaths, bounties and finished events. Shift+click loot to link it.
+The middle of the page, in four parts:
+
+* **Blood Calls** - who's being camped right now, with **Join**. Scroll for more. Click a call for its map, campers and helpers. See [Blood Calls](Blood-Calls).
+* **Blood Call Leaders** - This week or All time: joins, kills and points. **View all** (or a click anywhere on the card) opens the full Blood Call leaderboard.
+* **Top Bounties** - the biggest open bounties, with **View all bounties**. **+ Post a Bounty** sits next to **Raise a Blood Call**.
+* **The Bounty Hunter** - the one guildmate who holds the spot, with their bounties claimed, gold paid and time as Bounty Hunter. See [Bounties](Bounties#the-bounty-hunter).
+
+## Down the side
+
+* **Wanted This Week** - the enemies who killed us most since the Tuesday reset, with their guild, any bounty on them or a **+ Bounty** button, and **View all**
 * **Lifetime Leaderboard** and **Top This Week** - the top three, plus your own rank
-* **Open Bounties** - the biggest bounties, one per row
+
+## LFG
+
+Guildmates looking for a group for world PvP, a battleground, questing, a dungeon or a raid, with **Whisper** and **Invite** buttons. Post your own with **+ Post** and tick the roles you need (Tank, Healer, Damage). Click a post to see who's already in the party and which roles are still open.
+
+## Guild Activity
+
+The latest guild moments: level-ups, epic loot, PvP ranks, achievements, deaths, bounties, finished events, shrunken heads, guild achievements, promotions and finished Blood Calls. Shift+click loot to link it.
+
+Click **Guild Activity** to open the **last 7 days**, grouped by day, with filters (Highlights, Kills & bounties, Level-ups and more). Big moments have **Replay** to see the popup again, and **Grats** to cheer in guild chat.
 
 ## Did You Know?
 

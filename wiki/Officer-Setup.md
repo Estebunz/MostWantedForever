@@ -26,9 +26,20 @@ The Guild Leader can always do everything. The guild's **Discord info** is set h
 * **Points name** and **Short form** - rename Revenge Points / RP to fit your guild
 * Hype lines in guild chat, on or off
 
+## The Bounty Hunter
+
+**Options > GM tools > Blood Call > Bounty Hunter...** sets the [Bounty Hunter](Bounties#the-bounty-hunter) rules:
+
+* Points per bounty kill (1 by default)
+* Points needed to take the spot (100 by default)
+* Which guild rank The Bounty Hunter gets, picked from your own ranks
+* A weekly drop for bounty points (0% by default, in 5% steps)
+
+When someone takes the spot, the Guild Leader is told, and **Promote** / **Demote** on The Bounty Hunter card on The Crypt changes the rank.
+
 ## Weekly Blood Call Report
 
-After each Tuesday reset, the Guild Leader gets a report: who reached **Promote at** and could be promoted, and who fell under it.
+After each Tuesday reset, the Guild Leader gets a report: who reached **Promote at** and could be promoted, and who fell under it. **Demote** opens a rank picker, every rank change is checked against the roster, and the report shows each person's new rank.
 
 ## Announcements
 

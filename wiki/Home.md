@@ -14,6 +14,7 @@ There's nothing to set up and no website. Everything travels over the guild's ow
 * **[Getting Started](Getting-Started)** - install it, open it, and find your way around
 * **[FAQ](FAQ)** - quick answers to the usual questions
 * **[Commands](Commands)** - every `/mw` command
+* **[History](History)** - the addon's story so far, as a timeline
 
 ## The tabs
 
@@ -32,7 +33,7 @@ There's nothing to set up and no website. Everything travels over the guild's ow
 | | Feature | |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/Estebunz/MostWantedForever/main/images/Opt_bloodcall.png" width="32"> | **[Blood Calls](Blood-Calls)** | Getting camped? Call the guild, and earn Revenge Points for helping |
-| <img src="https://raw.githubusercontent.com/Estebunz/MostWantedForever/main/images/BountyIcon.png" width="32"> | **[Bounties](Bounties)** | Put gold on an enemy's head |
+| <img src="https://raw.githubusercontent.com/Estebunz/MostWantedForever/main/images/BountyIcon.png" width="32"> | **[Bounties](Bounties)** | Put gold on an enemy's head, and race for The Bounty Hunter spot |
 | <img src="https://raw.githubusercontent.com/Estebunz/MostWantedForever/main/images/Opt_debug.png" width="32"> | **[Officer Setup](Officer-Setup)** | Permissions, Blood Call rules and guild tools for the Guild Leader and officers |
 | <img src="https://raw.githubusercontent.com/Estebunz/MostWantedForever/main/images/Opt_appearance.png" width="32"> | **[Make It Yours](Make-It-Yours)** | Looks, sounds, popups and window size |
 

@@ -4,11 +4,11 @@ Everything about the enemies who've wronged the guild. Switch between **Nemesis*
 
 ## Nemesis
 
-Every enemy player who has killed a guildmate in the open world, with their guild, how often they've killed us, how often we've killed them back, and any bounty on them. Hover one to see which guildmates they've killed most.
+Every enemy player who has killed a guildmate in the open world, with their guild, how often they've killed us, how often we've killed them back, and any bounty on them. Click one to post a bounty on them. Hover one to see which guildmates they've killed most.
 
 ## Death Log
 
-Every guild death to enemy players in the last 30 days: who died, the killer (race, class and guild), anyone else involved, the zone and a **Show on map** button. Click the killer to put a bounty on them.
+Every guild death to enemy players in the last 30 days: who died, the killer (race, class and guild), anyone else involved, the zone and a **Show on map** button. Click the killer to open **Post a Bounty** for them.
 
 ## Death alerts
 

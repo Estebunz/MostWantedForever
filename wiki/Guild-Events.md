@@ -5,7 +5,7 @@ The **Events** tab has the calendar, upcoming events and past scoreboards. Anyon
 ## Event types
 
 * **Blood Hunt** - every honorable kill counts.
-* **Special event** - only some kills count. Pick races, classes and zones (a kill must match every filter you tick), then play in teams or solo.
+* **Special event** - only some kills count. Pick races, classes, zones or an **enemy guild** (a kill must match every filter you tick), then play in teams or solo. For an enemy guild, type one or more names separated by commas; names from Nemesis and Kill on Sight are suggested as you type. Only honorable kills on that guild count, and everyone taking part needs version 3.3.5 or newer.
 * **Raid night** - where and when to meet, a Discord sign-up link, and Raid-Helper sign-ups shown by role (Tanks, Healers, Melee, Ranged) after an officer imports them.
 * **Battleground night** - an announcement that the guild is focusing on one battleground. Sign up to show you're coming. Your HKs still count toward your totals.
 * **Duel Tournament** - single or double elimination, or groups then a playoff. The bracket is drawn when it starts, and wins are picked up from the game's duel message (or press **I won a duel**).

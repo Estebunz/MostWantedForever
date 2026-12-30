@@ -21,7 +21,7 @@ The first time you open it, **The Narrator** gives you a short guided tour of ev
 
 After that, a **Did You Know?** card shows one tip when you log in. Press **Play** to hear it read aloud, or **Show me** to jump straight to what it's about. Closing it tucks it into the **DYK?** button at the top of the window.
 
-When an update adds something new, a short **What's New** plays the first time you open the window.
+When an update adds something new, a short **What's New** plays the first time you open the window. Missed it? **Options > The Workshop > Play What's New** plays it again.
 
 ## Things to do on day one
 

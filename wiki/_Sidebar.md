@@ -6,6 +6,7 @@
 * [FAQ](FAQ)
 * [Commands](Commands)
 * [Changelog](Changelog)
+* [History](History)
 
 **Tabs**
 * [The Crypt](The-Crypt)
