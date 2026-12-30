@@ -16,6 +16,7 @@ Press **+ New Event**, or click an empty day on the calendar. Give it a name, ty
 
 * **Recurring:** every week or every 2 weeks. The next one is made by itself when one ends.
 * **Start automatically:** the event goes live on its own after a 10 second countdown.
+* **Count kills with no honor:** off by default. Tick it to let kills that give no honor (like low-level enemies) count toward the event score. Your killing blow counts, and so does a groupmate's. The same enemy counts once a minute, and these kills add to the event score only, not your HKs. You can switch it on while the event is running; scores, sign-ups and teams stay. Everyone needs version 3.3.8 or newer for these kills to count.
 * **Who can sign up:** tick the ranks that can join. All ranks are ticked by default. Others see "Not open to your rank", though their kills still count as usual.
 
 ## Sign-ups

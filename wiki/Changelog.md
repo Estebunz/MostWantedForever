@@ -2,9 +2,17 @@
 
 Every Most Wanted Forever release, newest first. Versions 1.4 and older are on **[Changelog: 1.x and older](Changelog-1.x)**.
 
-* [3.x](#337-2026-12-30) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
+* [3.x](#338-2026-12-30) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
 
 ---
+
+## 3.3.8 (2026-12-30)
+Howdy Most Wanted! A quick one for the hunt!
+
+📅 **Events**
+- Event planners can now let kills with no honor count.
+
+⚠ Restart your game fully after updating. You need this version for your low-level kills to count.
 
 ## 3.3.7 (2026-12-30)
 Howdy Most Wanted! A fresh batch of upgrades, straight from your ideas!
