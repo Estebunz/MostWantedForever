@@ -2,9 +2,48 @@
 
 Every Most Wanted Forever release, newest first. Versions 1.4 and older are on **[Changelog: 1.x and older](Changelog-1.x)**.
 
-* [3.x](#325-2026-12-28) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
+* [3.x](#335-2026-12-29) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
 
 ---
+
+## 3.3.5 (2026-12-29)
+Howdy Most Wanted! Time to put a price on some heads! This release covers everything since 3.2.5.
+
+💀 **Bounties**
+- New Post a Bounty window with a preview of the poster.
+- The Bounty Hunter: claim bounties for points. Only one person can hold it, until someone passes them.
+- The Guild Leader sets the points needed and an optional weekly decay.
+- New Bounties leaderboard with gold paid and time as Bounty Hunter.
+- New bounty achievements.
+
+🪦 **The Crypt**
+- Blood Calls and bounties are front and center.
+- Next Guild Event has its own box up top.
+- Wanted This Week shows who's killed us the most, with their guild.
+
+📰 **Guild Activity**
+- See the last 7 days, with filters.
+- Replay the big moments and send a Grats.
+- Shrunken heads, guild achievements, promotions and finished Blood Calls show up too.
+
+🏆 **Leaderboards**
+- Guild Totals on the Lifetime, Weekly, Blood Call and Bounties boards.
+
+👥 **LFG**
+- Pick the roles you need. Click a post to see who's in the group.
+
+📅 **Events**
+- Special events can count kills on one enemy guild, with suggestions as you type.
+
+🤠 **The Narrator**
+- Every line is re-recorded, and the guided tour now shows bounties.
+- Replay What's New any time: Options > The Workshop > Play What's New.
+
+🛠 **Handy**
+- Demote lets you pick the rank, and the weekly report shows the new one.
+- Bank Needs reaches everyone, even when no officer is online.
+
+⚠ Restart your game fully after updating. Everyone needs this version for enemy guild events to count right.
 
 ## 3.2.5 (2026-12-28)
 Hey everyone! A few quick fixes. This release includes 3.2.4.
