@@ -2,9 +2,23 @@
 
 Every Most Wanted Forever release, newest first. Versions 1.4 and older are on **[Changelog: 1.x and older](Changelog-1.x)**.
 
-* [3.x](#3311-2026-12-30) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
+* [3.x](#3312-2026-12-30) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
 
 ---
+
+## 3.3.12 (2026-12-30)
+Howdy Most Wanted! Another hotfix for the DYNASTY hunt.
+
+📅 **Events**
+- Event settings can't get wiped by an edit from an older version.
+- Enemy guild events count only kills on that guild.
+- Missed kills show in the Kills log with the reason.
+
+🔧 **Fixes**
+- Scoreboard rows have X, − and +, so planners can take back added kills.
+- The LIVE button no longer covers the search box.
+- Podium names are centered.
+- The debug log keeps 24 hours, and the bug report splits into Discord-sized parts.
 
 ## 3.3.11 (2026-12-30)
 Howdy Most Wanted! A hotfix for this week's DYNASTY hunt. This covers everything since 3.3.8.
