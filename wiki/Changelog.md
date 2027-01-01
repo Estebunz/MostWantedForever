@@ -2,9 +2,28 @@
 
 Every Most Wanted Forever release, newest first. Versions 1.4 and older are on **[Changelog: 1.x and older](Changelog-1.x)**.
 
-* [3.x](#3312-2026-12-30) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
+* [3.x](#3316-2026-12-31) · [2.x](#2102-2026-12-23) · [1.x and older](Changelog-1.x)
 
 ---
+
+## 3.3.16 (2026-12-31)
+Howdy Most Wanted! One more update for the DYNASTY hunt. This covers everything since 3.3.12.
+
+📅 **Events**
+- Kills on enemies whose guild isn't known yet are saved and count once they're seen in DYNASTY.
+- Scores stay right while kill lists are still syncing.
+
+🎯 **Bounties**
+- Claimed bounties stay on the board until they're paid.
+- A killing blow with no honor still claims a bounty.
+- The Bounty Hunter now has a cheering crowd. 💀
+
+🔧 **Fixes**
+- No more raid warning errors.
+- "Kills to go" won't repeat or show wrong numbers.
+- New members' versions show up, and the Kills report is much shorter.
+- Guild HKs on the Crypt opens the right leaderboard.
+- Newer versions share data first, so updating helps everyone sync.
 
 ## 3.3.12 (2026-12-30)
 Howdy Most Wanted! Another hotfix for the DYNASTY hunt.

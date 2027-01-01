@@ -10,7 +10,7 @@ Opens on two cards: **Leaderboards** and **Guild Achievements**.
 | **Weekly** | HKs since the weekly reset (Tuesday, 7:00 AM Pacific) |
 | **Blood Call** | Revenge Points: All time, This week and Last week |
 | **Events** | Events played, kills, kills per event, best event and wins |
-| **Bounties** | Bounties claimed, gold paid and time as Bounty Hunter. The podium shows only The Bounty Hunter, with no 2nd or 3rd place. See [Bounties](Bounties#the-bounty-hunter). |
+| **Bounties** | Bounties claimed, gold paid and time as Bounty Hunter. The podium shows only The Bounty Hunter, with a small cheering crowd on both sides. See [Bounties](Bounties#the-bounty-hunter). |
 | **Kills by** | The guild's kills by enemy race, class or zone, and who got them |
 
 * **The podium:** the top three stand as 3D models over every board (1st flexes, 2nd cheers, 3rd dances). You show as your real character.

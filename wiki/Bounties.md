@@ -17,10 +17,11 @@ Open someone else's bounty and **add your own gold**. The bounty shows the total
 
 ## Collecting
 
-* When a guildmate gets an honorable kill on a bounty target in the open world, their addon reports it. Kills in battlegrounds and arenas don't count.
+* When a guildmate lands the killing blow on a bounty target in the open world (even one that gives no honor), or gets an honorable kill on them, their addon reports it. Kills in battlegrounds and arenas don't count.
 * Everyone gets a **Bounty Collected** banner, and the poster and everyone who added gold are told who to pay.
 * Up to 10 guildmates can claim the same bounty before it runs out, and every claimer is listed.
 * Claimed posters get a big red **DEAD!** stamp.
+* A claimed bounty stays on the board, "waiting for payment", even after its time runs out (up to 14 days). No new claims come in after it expires.
 * The poster presses **Paid** to take it down, and it counts toward the killer's bounties on their character sheet.
 * Only the **first** claimer's kill counts toward The Bounty Hunter.
 * Options can take a screenshot of your bounty kills.
